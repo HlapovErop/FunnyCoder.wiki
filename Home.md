@@ -3,15 +3,15 @@
 
 ### [Следующее занятие](https://github.com/HlapovErop/FunnyCoder/wiki/Next-lesson)
 
-### Решения и проекты
+### [Решения и проекты](https://github.com/HlapovErop/FunnyCoder/tree/main/solutions_and_projects)
 
 ### Стеки:
-* JUST programming
-* Linux Ubuntu
-* Git
-* Python
-* Java
-* Ruby
+* [JUST programming](https://github.com/HlapovErop/FunnyCoder/wiki/JUST-programming)
+* [Linux Ubuntu](https://github.com/HlapovErop/FunnyCoder/wiki/Linux-Ubuntu)
+* [Git](https://github.com/HlapovErop/FunnyCoder/wiki/Git)
+* [Python](https://github.com/HlapovErop/FunnyCoder/wiki/Python)
+* [Java](https://github.com/HlapovErop/FunnyCoder/wiki/Java)
+* [Ruby](https://github.com/HlapovErop/FunnyCoder/wiki/Ruby)
 
 
 
